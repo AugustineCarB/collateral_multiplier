@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-03T16:23:41+00:00",
+    "generated_at_utc": "2026-12-04T21:53:44+00:00",
     "description": "US Treasury repo-velocity proxy for the Singh collateral multiplier. velocity = SFT_volume / (debt held by public - Fed SOMA Treasury holdings).",
     "columns": {
       "sofr_volume_bn": "SOFR daily volume, $ billions (NY Fed)",
@@ -16,28 +16,9 @@
       "collateral_multiplier_proxy_30d": "30-day rolling mean of proxy",
       "collateral_multiplier_proxy_90d": "90-day rolling mean of proxy"
     },
-    "latest_date": "2026-12-02"
+    "latest_date": "2026-12-03"
   },
   "series": [
-    {
-      "date": "2025-07-10",
-      "sofr_rate_pct": 4.31,
-      "sofr_volume_bn": 2735.0,
-      "tgcr_rate_pct": 4.3,
-      "tgcr_volume_bn": 1098.0,
-      "bgcr_rate_pct": 4.3,
-      "bgcr_volume_bn": 1123.0,
-      "debt_held_public_bn": 29237.384937,
-      "total_public_debt_bn": 36595.101611,
-      "soma_treasuries_bn": 4208.526,
-      "free_float_treasuries_bn": 25028.858937,
-      "velocity_sofr": 0.109274,
-      "velocity_tgcr": 0.043869,
-      "velocity_bgcr": 0.044868,
-      "collateral_multiplier_proxy": 0.066004,
-      "collateral_multiplier_proxy_30d": 0.065787,
-      "collateral_multiplier_proxy_90d": 0.063005
-    },
     {
       "date": "2025-07-11",
       "sofr_rate_pct": 4.31,
@@ -6943,16 +6924,35 @@
       "tgcr_volume_bn": 1281.0,
       "bgcr_rate_pct": 3.97,
       "bgcr_volume_bn": 1311.0,
-      "debt_held_public_bn": 33085.391759,
-      "total_public_debt_bn": 40849.591171,
-      "soma_treasuries_bn": 4592.998,
-      "free_float_treasuries_bn": 28492.393759,
-      "velocity_sofr": 0.116171,
-      "velocity_tgcr": 0.044959,
-      "velocity_bgcr": 0.046012,
-      "collateral_multiplier_proxy": 0.069048,
+      "debt_held_public_bn": 33085.512385,
+      "total_public_debt_bn": 40850.688794,
+      "soma_treasuries_bn": 4596.87,
+      "free_float_treasuries_bn": 28488.642385,
+      "velocity_sofr": 0.116187,
+      "velocity_tgcr": 0.044965,
+      "velocity_bgcr": 0.046018,
+      "collateral_multiplier_proxy": 0.069057,
       "collateral_multiplier_proxy_30d": 0.066757,
-      "collateral_multiplier_proxy_90d": 0.065168
+      "collateral_multiplier_proxy_90d": 0.065169
+    },
+    {
+      "date": "2026-12-03",
+      "sofr_rate_pct": 3.93,
+      "sofr_volume_bn": 3298.0,
+      "tgcr_rate_pct": 3.91,
+      "tgcr_volume_bn": 1280.0,
+      "bgcr_rate_pct": 3.91,
+      "bgcr_volume_bn": 1306.0,
+      "debt_held_public_bn": 33066.277323,
+      "total_public_debt_bn": 40809.295871,
+      "soma_treasuries_bn": 4596.87,
+      "free_float_treasuries_bn": 28469.407323,
+      "velocity_sofr": 0.115844,
+      "velocity_tgcr": 0.044961,
+      "velocity_bgcr": 0.045874,
+      "collateral_multiplier_proxy": 0.068893,
+      "collateral_multiplier_proxy_30d": 0.066941,
+      "collateral_multiplier_proxy_90d": 0.065202
     }
   ]
 }
