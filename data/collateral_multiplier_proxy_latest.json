@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-10T04:57:59+00:00",
+    "generated_at_utc": "2026-12-11T07:01:36+00:00",
     "description": "US Treasury repo-velocity proxy for the Singh collateral multiplier. velocity = SFT_volume / (debt held by public - Fed SOMA Treasury holdings).",
     "columns": {
       "sofr_volume_bn": "SOFR daily volume, $ billions (NY Fed)",
@@ -16,28 +16,9 @@
       "collateral_multiplier_proxy_30d": "30-day rolling mean of proxy",
       "collateral_multiplier_proxy_90d": "90-day rolling mean of proxy"
     },
-    "latest_date": "2026-12-08"
+    "latest_date": "2026-12-09"
   },
   "series": [
-    {
-      "date": "2025-07-16",
-      "sofr_rate_pct": 4.34,
-      "sofr_volume_bn": 2771.0,
-      "tgcr_rate_pct": 4.33,
-      "tgcr_volume_bn": 1108.0,
-      "bgcr_rate_pct": 4.33,
-      "bgcr_volume_bn": 1141.0,
-      "debt_held_public_bn": 29279.025456,
-      "total_public_debt_bn": 36627.854977,
-      "soma_treasuries_bn": 4206.523,
-      "free_float_treasuries_bn": 25072.502456,
-      "velocity_sofr": 0.110519,
-      "velocity_tgcr": 0.044192,
-      "velocity_bgcr": 0.045508,
-      "collateral_multiplier_proxy": 0.06674,
-      "collateral_multiplier_proxy_30d": 0.06607,
-      "collateral_multiplier_proxy_90d": 0.063332
-    },
     {
       "date": "2025-07-17",
       "sofr_rate_pct": 4.34,
@@ -6953,6 +6934,25 @@
       "collateral_multiplier_proxy": 0.068757,
       "collateral_multiplier_proxy_30d": 0.06725,
       "collateral_multiplier_proxy_90d": 0.065238
+    },
+    {
+      "date": "2026-12-09",
+      "sofr_rate_pct": 3.91,
+      "sofr_volume_bn": 3255.0,
+      "tgcr_rate_pct": 3.89,
+      "tgcr_volume_bn": 1313.0,
+      "bgcr_rate_pct": 3.89,
+      "bgcr_volume_bn": 1345.0,
+      "debt_held_public_bn": 33038.535207,
+      "total_public_debt_bn": 40789.040837,
+      "soma_treasuries_bn": 4602.286,
+      "free_float_treasuries_bn": 28436.249207,
+      "velocity_sofr": 0.114467,
+      "velocity_tgcr": 0.046173,
+      "velocity_bgcr": 0.047299,
+      "collateral_multiplier_proxy": 0.069313,
+      "collateral_multiplier_proxy_30d": 0.06741,
+      "collateral_multiplier_proxy_90d": 0.065281
     }
   ]
 }
