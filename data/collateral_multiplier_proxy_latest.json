@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-16T06:56:04+00:00",
+    "generated_at_utc": "2026-12-16T22:07:14+00:00",
     "description": "US Treasury repo-velocity proxy for the Singh collateral multiplier. velocity = SFT_volume / (debt held by public - Fed SOMA Treasury holdings).",
     "columns": {
       "sofr_volume_bn": "SOFR daily volume, $ billions (NY Fed)",
@@ -16,28 +16,9 @@
       "collateral_multiplier_proxy_30d": "30-day rolling mean of proxy",
       "collateral_multiplier_proxy_90d": "90-day rolling mean of proxy"
     },
-    "latest_date": "2026-12-14"
+    "latest_date": "2026-12-15"
   },
   "series": [
-    {
-      "date": "2025-07-22",
-      "sofr_rate_pct": 4.28,
-      "sofr_volume_bn": 2692.0,
-      "tgcr_rate_pct": 4.27,
-      "tgcr_volume_bn": 1092.0,
-      "bgcr_rate_pct": 4.27,
-      "bgcr_volume_bn": 1115.0,
-      "debt_held_public_bn": 29332.747751,
-      "total_public_debt_bn": 36711.532407,
-      "soma_treasuries_bn": 4206.523,
-      "free_float_treasuries_bn": 25126.224751,
-      "velocity_sofr": 0.107139,
-      "velocity_tgcr": 0.043461,
-      "velocity_bgcr": 0.044376,
-      "collateral_multiplier_proxy": 0.064992,
-      "collateral_multiplier_proxy_30d": 0.066224,
-      "collateral_multiplier_proxy_90d": 0.063641
-    },
     {
       "date": "2025-07-23",
       "sofr_rate_pct": 4.28,
@@ -6953,6 +6934,25 @@
       "collateral_multiplier_proxy": 0.069285,
       "collateral_multiplier_proxy_30d": 0.067659,
       "collateral_multiplier_proxy_90d": 0.065404
+    },
+    {
+      "date": "2026-12-15",
+      "sofr_rate_pct": 4.2,
+      "sofr_volume_bn": 3336.0,
+      "tgcr_rate_pct": 4.17,
+      "tgcr_volume_bn": 1300.0,
+      "bgcr_rate_pct": 4.17,
+      "bgcr_volume_bn": 1334.0,
+      "debt_held_public_bn": 33092.294743,
+      "total_public_debt_bn": 40888.775758,
+      "soma_treasuries_bn": 4602.286,
+      "free_float_treasuries_bn": 28490.008743,
+      "velocity_sofr": 0.117094,
+      "velocity_tgcr": 0.04563,
+      "velocity_bgcr": 0.046823,
+      "collateral_multiplier_proxy": 0.069849,
+      "collateral_multiplier_proxy_30d": 0.067719,
+      "collateral_multiplier_proxy_90d": 0.065459
     }
   ]
 }
