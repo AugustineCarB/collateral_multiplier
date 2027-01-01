@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-31T20:50:04+00:00",
+    "generated_at_utc": "2027-01-01T21:13:39+00:00",
     "description": "US Treasury repo-velocity proxy for the Singh collateral multiplier. velocity = SFT_volume / (debt held by public - Fed SOMA Treasury holdings).",
     "columns": {
       "sofr_volume_bn": "SOFR daily volume, $ billions (NY Fed)",
@@ -6943,11 +6943,11 @@
       "tgcr_volume_bn": 1272.0,
       "bgcr_rate_pct": 4.18,
       "bgcr_volume_bn": 1294.0,
-      "debt_held_public_bn": 33078.156073,
-      "total_public_debt_bn": 40898.974607,
-      "soma_treasuries_bn": 4613.782,
-      "free_float_treasuries_bn": 28464.374073,
-      "velocity_sofr": 0.114072,
+      "debt_held_public_bn": 33078.679656,
+      "total_public_debt_bn": 40902.130962,
+      "soma_treasuries_bn": 4613.931,
+      "free_float_treasuries_bn": 28464.748656,
+      "velocity_sofr": 0.114071,
       "velocity_tgcr": 0.044687,
       "velocity_bgcr": 0.04546,
       "collateral_multiplier_proxy": 0.068073,
